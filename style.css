@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    font-family: "inter";
+}
+#menusuperior{
+    background-image: url(imagens/fundo-menusuperior.svg);
+    background-color: #303030;  
+    width: 1440;
+    height: 458;
+    angle: 0 deg;
+    opacity: 1;
+    
+    
+    }
+#layout{ 
+    width: 1,440px;
+    height: 475px;
+}
+
+#título-menusuperior{
+  margin-left: 62px;
+  margin-top: 206px;
+  color:#FFFFFF
+  
+  
+}
+#texto-menusuperior{
+    margin-left: 62px;
+    margin-top: 13px;
+    color:#FFFFFF;
+    padding-bottom: 160px;
+}
+
+#menu-meio{
+   color:#000000;
+   margin-top:250px;
+   margin-left: 77px;
+
+}
+#imagemmeio{ 
+    margin-left: 400px;
+    margin-top: -155px;
+}
+
+#menuinformacional{
+    background-color:#F9F9F9;    
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+.icone{
+    margin: 50px 0px 50px 108px;
+}
+#formulario{
+  text-align: center;
+  background-color: #303030;
+}
+
+  #titulo-formulario{
+    font-size: 25px;
+    margin:25px;
+    color:#FFFFFF
+    
+  }
+
+input{
+width: 300px;
+height: 40px;
+background-color: #FFFFFF;
+margin: 15px;
+border: 0px;
+border-radius: 5px;
+padding-left: 10px;
+}
+button{
+background-color: #C07212;
+height: 40px;
+width: 250px;
+color:#FFFFFF;
+border: 0px;
+border-radius: 5px;
+margin-bottom: 50px;
+font-weight: bolder;
+cursor: pointer;
+}
+button:hover{
+background-color:#db8c2c;
+color: white;
+transform: translateY(-7px);
+box-shadow: 0px 15px 20px #ada59a34;
+transition-duration: 0.5s;
+}
+
+    
+
+
+
+
+
+
+    
+
+
